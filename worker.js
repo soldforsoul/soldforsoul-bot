@@ -24,9 +24,8 @@ const DELIVERY_TEXT =
 const CUSTOM_PROMPT_TEXT =
   "<b>" + CUSTOM_PROMPT_MARKER + "</b>\n\n" +
   "Напишите одним сообщением в ответ на это:\n" +
-  "— что нужно (например: flared jeans / куртка)\n" +
-  "— рост и желаемые замеры / размер\n" +
-  "— пожелания по цвету, деталям или бюджету";
+  "— замеры\n" +
+  "— пожелания по цвету или деталям";
 
 async function tgCall(token, method, payload) {
   const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
@@ -114,7 +113,7 @@ export default {
           parse_mode: "HTML",
           reply_markup: {
             force_reply: true,
-            input_field_placeholder: "Модель, рост, замеры, пожелания...",
+            input_field_placeholder: "Замеры, пожелания по цвету или деталям...",
           },
         });
         await tgCall(token, "answerCallbackQuery", { callback_query_id: cq.id });
@@ -196,7 +195,7 @@ export default {
         parse_mode: "HTML",
         reply_markup: {
           force_reply: true,
-          input_field_placeholder: "Модель, рост, замеры, пожелания...",
+          input_field_placeholder: "Замеры, пожелания по цвету или деталям...",
         },
       });
     } else if (low === "/delivery" || low === "оплата и доставка" || low === "доставка") {
