@@ -1,0 +1,496 @@
+[
+  {
+    "id": "sfs-15",
+    "sku": "sfs-01",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2025-10-13",
+    "spec": "2025-10-13 · ручная работа",
+    "coverFile": "./images/img_05.webp",
+    "photoCount": 3,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "﻿",
+    "specs": [
+      "Дата выхода: 2025-10-13",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_05.webp",
+      "./images/img_16.webp",
+      "./images/img_27.webp"
+    ]
+  },
+  {
+    "id": "sfs-19",
+    "sku": "sfs-02",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2025-10-13",
+    "spec": "2025-10-13 · ручная работа",
+    "coverFile": "./images/img_38.webp",
+    "photoCount": 6,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2025-10-13",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_38.webp",
+      "./images/img_49.webp",
+      "./images/img_60.webp",
+      "./images/img_71.webp",
+      "./images/img_82.webp",
+      "./images/img_86.webp"
+    ]
+  },
+  {
+    "id": "sfs-32",
+    "sku": "sfs-04",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2025-11-20",
+    "spec": "2025-11-20 · ручная работа",
+    "coverFile": "./images/img_01.webp",
+    "photoCount": 6,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2025-11-20",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_01.webp",
+      "./images/img_02.webp",
+      "./images/img_03.webp",
+      "./images/img_04.webp",
+      "./images/img_06.webp",
+      "./images/img_07.webp"
+    ]
+  },
+  {
+    "id": "sfs-51",
+    "sku": "sfs-05",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "leaky flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2025-12-15",
+    "spec": "2025-12-15 · ручная работа",
+    "coverFile": "./images/img_08.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2025-12-15",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_08.webp",
+      "./images/img_09.webp",
+      "./images/img_10.webp",
+      "./images/img_11.webp",
+      "./images/img_12.webp"
+    ]
+  },
+  {
+    "id": "sfs-62",
+    "sku": "sfs-06",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2025-12-31",
+    "spec": "2025-12-31 · ручная работа",
+    "coverFile": "./images/img_13.webp",
+    "photoCount": 6,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2025-12-31",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_13.webp",
+      "./images/img_14.webp",
+      "./images/img_15.webp",
+      "./images/img_17.webp",
+      "./images/img_18.webp",
+      "./images/img_19.webp"
+    ]
+  },
+  {
+    "id": "sfs-71",
+    "sku": "sfs-07",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "camo flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-02-15",
+    "spec": "2026-02-15 · ручная работа",
+    "coverFile": "./images/img_20.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-02-15",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_20.webp",
+      "./images/img_21.webp",
+      "./images/img_22.webp",
+      "./images/img_23.webp",
+      "./images/img_24.webp"
+    ]
+  },
+  {
+    "id": "sfs-83",
+    "sku": "sfs-08",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "baggy jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-02-25",
+    "spec": "2026-02-25 · ручная работа",
+    "coverFile": "./images/img_25.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-02-25",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_25.webp",
+      "./images/img_26.webp",
+      "./images/img_28.webp",
+      "./images/img_29.webp",
+      "./images/img_30.webp"
+    ]
+  },
+  {
+    "id": "sfs-90",
+    "sku": "sfs-09",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "dark blue flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-04-01",
+    "spec": "2026-04-01 · ручная работа",
+    "coverFile": "./images/img_31.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-04-01",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_31.webp",
+      "./images/img_32.webp",
+      "./images/img_33.webp",
+      "./images/img_34.webp",
+      "./images/img_35.webp"
+    ]
+  },
+  {
+    "id": "sfs-97",
+    "sku": "sfs-10",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "baggy jeans with white stripes",
+    "price": null,
+    "sold": true,
+    "date": "2026-04-12",
+    "spec": "2026-04-12 · ручная работа",
+    "coverFile": "./images/img_36.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-04-12",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_36.webp",
+      "./images/img_37.webp",
+      "./images/img_39.webp",
+      "./images/img_40.webp",
+      "./images/img_41.webp"
+    ]
+  },
+  {
+    "id": "sfs-102",
+    "sku": "sfs-11",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "cargo baggy jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-04-12",
+    "spec": "2026-04-12 · ручная работа",
+    "coverFile": "./images/img_42.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-04-12",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_42.webp",
+      "./images/img_43.webp",
+      "./images/img_44.webp",
+      "./images/img_45.webp",
+      "./images/img_46.webp"
+    ]
+  },
+  {
+    "id": "sfs-107",
+    "sku": "sfs-12",
+    "brand": "soldforsoul",
+    "category": "pants",
+    "name": "baggy sweatpants",
+    "price": null,
+    "sold": true,
+    "date": "2026-04-12",
+    "spec": "2026-04-12 · ручная работа",
+    "coverFile": "./images/img_47.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-04-12",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_47.webp",
+      "./images/img_48.webp",
+      "./images/img_50.webp",
+      "./images/img_51.webp",
+      "./images/img_52.webp"
+    ]
+  },
+  {
+    "id": "sfs-112",
+    "sku": "sfs-13",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "baggy flare jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-04-12",
+    "spec": "2026-04-12 · ручная работа",
+    "coverFile": "./images/img_53.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-04-12",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_53.webp",
+      "./images/img_54.webp",
+      "./images/img_55.webp",
+      "./images/img_56.webp",
+      "./images/img_57.webp"
+    ]
+  },
+  {
+    "id": "sfs-117",
+    "sku": "sfs-14",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "dark blue flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-04-12",
+    "spec": "2026-04-12 · ручная работа",
+    "coverFile": "./images/img_58.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-04-12",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_58.webp",
+      "./images/img_59.webp",
+      "./images/img_61.webp",
+      "./images/img_62.webp",
+      "./images/img_63.webp"
+    ]
+  },
+  {
+    "id": "sfs-122",
+    "sku": "sfs-15",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "double waisted flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-04-12",
+    "spec": "2026-04-12 · ручная работа",
+    "coverFile": "./images/img_64.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-04-12",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_64.webp",
+      "./images/img_65.webp",
+      "./images/img_66.webp",
+      "./images/img_67.webp",
+      "./images/img_68.webp"
+    ]
+  },
+  {
+    "id": "sfs-130",
+    "sku": "sfs-16",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "light blue flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-06-22",
+    "spec": "2026-06-22 · ручная работа",
+    "coverFile": "./images/img_69.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-06-22",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_69.webp",
+      "./images/img_70.webp",
+      "./images/img_72.webp",
+      "./images/img_73.webp",
+      "./images/img_74.webp"
+    ]
+  },
+  {
+    "id": "sfs-135",
+    "sku": "sfs-17",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "black blue flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-06-22",
+    "spec": "2026-06-22 · ручная работа",
+    "coverFile": "./images/img_75.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-06-22",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_75.webp",
+      "./images/img_76.webp",
+      "./images/img_77.webp",
+      "./images/img_78.webp",
+      "./images/img_79.webp"
+    ]
+  },
+  {
+    "id": "sfs-140",
+    "sku": "sfs-18",
+    "brand": "soldforsoul",
+    "category": "jeans",
+    "name": "black blue flared jeans",
+    "price": null,
+    "sold": true,
+    "date": "2026-06-22",
+    "spec": "2026-06-22 · ручная работа",
+    "coverFile": "./images/img_80.webp",
+    "photoCount": 5,
+    "sizes": [
+      "one size (1 of 1)"
+    ],
+    "avitoUrl": null,
+    "description": "",
+    "specs": [
+      "Дата выхода: 2026-06-22",
+      "ручная работа"
+    ],
+    "images": [
+      "./images/img_80.webp",
+      "./images/img_81.webp",
+      "./images/img_83.webp",
+      "./images/img_84.webp",
+      "./images/img_85.webp"
+    ]
+  }
+]
