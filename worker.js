@@ -25,10 +25,10 @@ const CUSTOM_PROMPT_TEXT =
   "<b>" + CUSTOM_PROMPT_MARKER + "</b>\n\n" +
   "Напишите одним сообщением в ответ на это:\n" +// Cloudflare Worker для @soldforsoul_bot
 // Переменные в wrangler.toml ([vars]):
-//   ADMIN_ID     = твой числовой Telegram ID (узнать командой /id)
-//   WEBAPP_URL   = https://имя-твоего-сайта.netlify.app
+//   ADMIN_ID     = 1280044235 (узнать командой /id)
+//   WEBAPP_URL   = https://soldforsoul.netlify.app
 // Секреты (Cloudflare -> Настройки -> Переменные и секреты -> Секрет):
-//   BOT_TOKEN    = токен от @BotFather
+//   BOT_TOKEN    = 9215549082:AAG1eZ5MkC-FwiJRDcSEZaYxcyhhe0GJd5s
 //   GITHUB_TOKEN = Fine-grained token GitHub с правом Contents: Read & write на soldforsoul/soldforsoul-bot
 
 const SOLDFORSOUL_CHANNEL = "https://t.me/soldforsoul";
